@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "batch_id": "batch2",
+    "processed_files": [
+      "4、穿刺器2025.2.md",
+      "5、切口保护套2025.2.md",
+      "6、取物袋2025.1.md"
+    ],
+    "processing_date": "2026-04-20",
+    "fabric_principles": {
+      "determinism": "所有信息直接从文本提取，无推测",
+      "traceability": "每个实体都有明确的来源文件和关键工程尺寸",
+      "equivalence": "提取了完整的规格参数用于FFF比对"
+    },
+    "key_findings": "发现完整的腹腔镜手术产品生态系统"
+  },
+  "entities": {
+    "products": [
+      {
+        "id": "product_004",
+        "name": "一次性使用腹腔镜用穿刺器",
+        "type": "Product",
+        "models": {
+          "CCA型": ["CCA5-60/110/160", "CCA8-60/110/160", "CCA10-60/110/160", "CCA15-60/110/160", "CCA18-60/110/160"],
+          "CCB型": ["CCB5-60/100/160", "CCB8-60/100/160", "CCB10-60/100/160", "CCB12-60/100/160", "CCB15-60/100/160", "CCB18-60/100/160"],
+          "CCC型": ["CCC5-70", "CCC10-70", "CCC12-70", "CCC15-70"]
+        },
+        "key_engineering_dimensions": {
+          "穿刺套管内径": {"min": 5.8, "max": 17.9, "unit": "mm"},
+          "穿刺锥外径": {"min": 5.7, "max": 17.7, "unit": "mm"},
+          "穿刺套管长度": {"values": [60, 100, 110, 160], "unit": "mm"},
+          "总长": {"min": 98, "max": 109, "unit": "mm", "note": "仅CCC型"}
+        },
+        "source_file": "4、穿刺器2025.2.md",
+        "company": "力可束(浙江)医疗科技有限公司",
+        "standard": "浙械注准20232021557",
+        "material": "高强度医用高分子材料+医用不锈钢"
+      },
+      {
+        "id": "product_005",
+        "name": "一次性无菌手术切口保护套",
+        "type": "Product",
+        "models": {
+          "QTA型": ["QTA-40/40-40/100", "QTA-50/50-50/100", "QTA-60/70-60/150", "QTA-70/80-70/150", "QTA-80/90-80/150", "QTA-100/110-100/150", "QTA-120/130-120/250", "QTA-150/160-150/250", "QTA-180/190-180/250", "QTA-200/210-200/250", "QTA-220/230-220/250", "QTA-250/260-250/250", "QTA-270/280-270/250", "QTA-280/290-280/250", "QTA-320/330-320/250"],
+          "QTB型": ["QTB-40/30-15/20", "QTB-40/30-15/30", "QTB-50/40-15/20", "QTB-50/40-25/25", "QTB-50/40-25/35", "QTB-60/50-25/25", "QTB-60/50-25/50", "QTB-70/60-35/50", "QTB-70/70-35/30", "QTB-70/70-35/40", "QTB-100/80-60/40", "QTB-120/100-60/25", "QTB-120/100-60/40", "QTB-150/70-50/20", "QTB-150/70-60/5"]
+        },
+        "key_engineering_dimensions": {
+          "外环直径": {"min": 40, "max": 320, "unit": "mm"},
+          "置入环直径": {"min": 30, "max": 330, "unit": "mm"},
+          "通道直径": {"min": 15, "max": 320, "unit": "mm"},
+          "长度L": {"min": 5, "max": 250, "unit": "mm"},
+          "外环高度": {"value": 16, "unit": "mm", "note": "仅QTA型"}
+        },
+        "source_file": "5、切口保护套2025.2.md",
+        "company": "力可束(浙江)医疗科技有限公司",
+        "material": "两种材质（未具体说明）"
+      },
+      {
+        "id": "product_006",
+        "name": "一次性取物袋",
+        "type": "Product",
+        "models": {
+          "A型(简易取物袋)": ["QWA1/A2/A3-100", "QWA1/A2/A3-200", "QWA1/A2/A3-350", "QWA1/A2/A3-500", "QWA1/A2/A3-750"],
+          "B型(拉杆式取物袋)": ["QWB1/B2/B3/B4/B5-100P/S", "QWB1/B2/B3/B4/B5-200P/S", "QWB1/B2/B3/B4/B5-350P/S", "QWB1/B2/B3/B4/B5-500P/S", "QWB1/B2/B3/B4/B5-750P/S"],
+          "C型(拉杆拉绳式取物袋)": ["QWC1/C2-100", "QWC1/C2-200", "QWC1/C2-350", "QWC1/C2-500", "QWC1/C2-750"]
+        },
+        "key_engineering_dimensions": {
+          "容量": {"min": 100, "max": 750, "unit": "ml"},
+          "长度": {"value": 265, "unit": "mm"},
+          "直径": {"value": 10.5, "unit": "mm"}
+        },
+        "packaging": {
+          "small_package": "1支",
+          "medium_package": "15支/盒"
+        },
+        "source_file": "6、取物袋2025.1.md",
+        "company": "力可束(浙江)医疗科技有限公司",
+        "materials": [
+          {
+            "component": "支撑圈",
+            "material": "优质镍钛合金材料",
+            "properties": ["支撑性好", "展开充分"]
+          },
+          {
+            "component": "袋体",
+            "material": "高强度TPU材料",
+            "properties": ["生物相容性好", "柔软", "强度高"]
+          }
+        ]
+      }
+    ],
+    "procedures": [
+      {
+        "id": "procedure_004",
+        "name": "腹腔镜检查和手术过程中，对人体腹壁组织穿刺，建立腹腔手术的工作通道",
+        "type": "Procedure",
+        "source_file": "4、穿刺器2025.2.md",
+        "applicable_products": ["product_004"]
+      },
+      {
+        "id": "procedure_005",
+        "name": "腹腔镜手术、小切口手术",
+        "type": "Procedure",
+        "source_file": "5、切口保护套2025.2.md",
+        "applicable_products": ["product_005"]
+      },
+      {
+        "id": "procedure_006",
+        "name": "腔镜手术时将活检样本从手术区域取出，微创窥镜手术下收集人体组织标本/异物并取出体外",
+        "type": "Procedure",
+        "source_file": "6、取物袋2025.1.md",
+        "applicable_products": ["product_006"]
+      }
+    ],
+    "departments": [
+      {
+        "id": "department_005",
+        "name": "肝胰脾胆外科",
+        "type": "Department",
+        "source_files": ["5、切口保护套2025.2.md", "6、取物袋2025.1.md"],
+        "applicable_products": ["product_005", "product_006"]
+      },
+      {
+        "id": "department_006",
+        "name": "胃肠外科",
+        "type": "Department",
+        "source_files": ["4、穿刺器2025.2.md", "5、切口保护套2025.2.md", "6、取物袋2025.1.md"],
+        "applicable_products": ["product_004", "product_005", "product_006"]
+      }
+    ]
+  },
+  "surgical_workflows": {
+    "laparoscopic_surgery_ecosystem": {
+      "workflow_name": "腹腔镜手术标准流程",
+      "description": "完整的腹腔镜手术产品生态系统，涵盖从建立通道到切口闭合的全过程",
+      "steps": [
+        {
+          "step": 1,
+          "product_id": "product_004",
+          "product_name": "一次性使用腹腔镜用穿刺器",
+          "function": "建立手术通道",
+          "key_dimensions": "穿刺套管内径5.8-17.9mm，长度60-160mm"
+        },
+        {
+          "step": 2,
+          "product_id": "product_005",
+          "product_name": "一次性无菌手术切口保护套",
+          "function": "保护切口组织",
+          "key_dimensions": "外环直径40-320mm，通道直径15-320mm"
+        },
+        {
+          "step": 3,
+          "product_id": "product_006",
+          "product_name": "一次性取物袋",
+          "function": "取出活检样本和组织",
+          "key_dimensions": "容量100-750ml，直径10.5mm，长度265mm"
+        },
+        {
+          "step": 4,
+          "product_id": "product_003",
+          "product_name": "一次性使用微创筋膜闭合器",
+          "function": "闭合手术切口",
+          "key_dimensions": "闭合器外壳直径13mm，针管直径1.4-2.1mm"
+        }
+      ],
+      "shared_company": "力可束(浙江)医疗科技有限公司",
+      "applicable_departments": ["普外科", "妇科", "泌尿外科", "胃肠外科", "肝胆外科"],
+      "evidence": "所有产品在相同科室有重叠适用性，形成完整的手术流程"
+    }
+  },
+  "cross_product_analysis": {
+    "shared_departments_network": {
+      "普外科": ["product_001", "product_002", "product_003", "product_004", "product_005", "product_006"],
+      "妇科": ["product_001", "product_003", "product_004", "product_005", "product_006"],
+      "泌尿外科": ["product_001", "product_003", "product_004", "product_005", "product_006"],
+      "胃肠外科": ["product_003", "product_004", "product_005", "product_006"],
+      "肝胆外科": ["product_003", "product_004", "product_005", "product_006"],
+      "胸外科": ["product_001", "product_003", "product_004"]
+    },
+    "material_supply_chain": {
+      "metals": [
+        {"material": "医用不锈钢", "used_in": ["product_004"], "component": "穿刺杆"},
+        {"material": "镍钛合金", "used_in": ["product_006"], "component": "支撑圈"}
+      ],
+      "polymers": [
+        {"material": "高强度医用高分子材料", "used_in": ["product_004"], "component": "穿刺杆"},
+        {"material": "TPU材料", "used_in": ["product_006"], "component": "袋体"},
+        {"material": "惰性进口材料", "used_in": ["product_001"], "component": "闭合夹", "status": "Pending_Clarification"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "sig_2026_04_20_gkp_laparoscopic_demand",
+      "type": "signal",
+      "status": "adopted",
+      "timestamp": "2026-04-20",
+      "desc": "Google Keywords Planner data indicates strong commercial demand in laparoscopic access, closure, and consumable categories relevant to the current FABRIC product graph."
+    },
+    {
+      "id": "ins_2026_04_20_access_closure_cluster",
+      "type": "insight",
+      "status": "active",
+      "timestamp": "2026-04-20",
+      "desc": "The current FABRIC workspace already contains a coherent laparoscopic workflow cluster that overlaps with commercially validated keyword demand."
+    },
+    {
+      "id": "strat_2026_04_20_cluster_priority",
+      "type": "strategy",
+      "status": "executing",
+      "timestamp": "2026-04-20",
+      "desc": "Prioritize the laparoscopic access-and-closure cluster as the first strategic delivery lane for the FABRIC workspace."
+    },
+    {
+      "id": "strat_2026_04_20_signal_ingestion",
+      "type": "strategy",
+      "status": "executing",
+      "timestamp": "2026-04-20",
+      "desc": "Standardize future external signal ingestion for keywords, GSC, GA4, and competitor exports."
+    }
+  ],
+  "edges": [
+    {
+      "source": "sig_2026_04_20_gkp_laparoscopic_demand",
+      "target": "ins_2026_04_20_access_closure_cluster",
+      "relation": "informs"
+    },
+    {
+      "source": "ins_2026_04_20_access_closure_cluster",
+      "target": "strat_2026_04_20_cluster_priority",
+      "relation": "drives"
+    },
+    {
+      "source": "sig_2026_04_20_gkp_laparoscopic_demand",
+      "target": "strat_2026_04_20_signal_ingestion",
+      "relation": "drives"
+    },
+    {
+      "source": "sig_2026_04_20_gkp_laparoscopic_demand",
+      "target": "strat_2026_04_20_signal_ingestion",
+      "relation": "feeds"
+    }
+  ]
+}

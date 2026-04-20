@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "product_id": "product_006",
+    "product_name": "一次性取物袋",
+    "source_files": [
+      "6、取物袋2025.1.md"
+    ],
+    "processing_date": "2026-04-20",
+    "data_level": "Engineering Level"
+  },
+  "product": {
+    "id": "product_006",
+    "name": "一次性取物袋",
+    "type": "Product",
+    "models": {
+      "A型(简易取物袋)": [
+        "QWA1/A2/A3-100",
+        "QWA1/A2/A3-200",
+        "QWA1/A2/A3-350",
+        "QWA1/A2/A3-500",
+        "QWA1/A2/A3-750"
+      ],
+      "B型(拉杆式取物袋)": [
+        "QWB1/B2/B3/B4/B5-100P/S",
+        "QWB1/B2/B3/B4/B5-200P/S",
+        "QWB1/B2/B3/B4/B5-350P/S",
+        "QWB1/B2/B3/B4/B5-500P/S",
+        "QWB1/B2/B3/B4/B5-750P/S"
+      ],
+      "C型(拉杆拉绳式取物袋)": [
+        "QWC1/C2-100",
+        "QWC1/C2-200",
+        "QWC1/C2-350",
+        "QWC1/C2-500",
+        "QWC1/C2-750"
+      ]
+    },
+    "key_engineering_dimensions": {
+      "容量": {
+        "min": 100,
+        "max": 750,
+        "unit": "ml"
+      },
+      "长度": {
+        "value": 265,
+        "unit": "mm"
+      },
+      "直径": {
+        "value": 10.5,
+        "unit": "mm"
+      }
+    },
+    "packaging": {
+      "small_package": "1支",
+      "medium_package": "15支/盒"
+    },
+    "source_file": "6、取物袋2025.1.md",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "materials": [
+      {
+        "component": "支撑圈",
+        "material": "优质镍钛合金材料",
+        "properties": [
+          "支撑性好",
+          "展开充分"
+        ]
+      },
+      {
+        "component": "袋体",
+        "material": "高强度TPU材料",
+        "properties": [
+          "生物相容性好",
+          "柔软",
+          "强度高"
+        ]
+      }
+    ]
+  },
+  "related_entities": {
+    "materials": [],
+    "procedures": [
+      {
+        "id": "procedure_006",
+        "name": "腔镜手术时将活检样本从手术区域取出，微创窥镜手术下收集人体组织标本/异物并取出体外",
+        "type": "Procedure",
+        "source_file": "6、取物袋2025.1.md",
+        "applicable_products": [
+          "product_006"
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "department_005",
+        "name": "肝胰脾胆外科",
+        "type": "Department",
+        "source_files": [
+          "5、切口保护套2025.2.md",
+          "6、取物袋2025.1.md"
+        ],
+        "applicable_products": [
+          "product_005",
+          "product_006"
+        ]
+      },
+      {
+        "id": "department_006",
+        "name": "胃肠外科",
+        "type": "Department",
+        "source_files": [
+          "4、穿刺器2025.2.md",
+          "5、切口保护套2025.2.md",
+          "6、取物袋2025.1.md"
+        ],
+        "applicable_products": [
+          "product_004",
+          "product_005",
+          "product_006"
+        ]
+      }
+    ],
+    "companies": [],
+    "standards": []
+  },
+  "relationships": {
+    "manufactured_by": [],
+    "used_in": [
+      {
+        "from": "product_006",
+        "to": "procedure_006",
+        "type": "used_in"
+      }
+    ],
+    "applicable_in": [
+      {
+        "from": "product_006",
+        "to": "department_005",
+        "type": "applicable_in"
+      },
+      {
+        "from": "product_006",
+        "to": "department_006",
+        "type": "applicable_in"
+      }
+    ],
+    "contains_material": [],
+    "complies_with": [],
+    "workflow_links": [
+      {
+        "from": "product_006",
+        "to": "product_005",
+        "type": "workflow_link",
+        "relation": "next_step",
+        "direction": "incoming",
+        "label": "切口保护后进入标本取出"
+      },
+      {
+        "from": "product_006",
+        "to": "product_003",
+        "type": "workflow_link",
+        "relation": "next_step",
+        "direction": "outgoing",
+        "label": "标本取出后闭合筋膜"
+      }
+    ]
+  },
+  "engineering_data": {
+    "tolerances": {
+      "B型取物袋长度": "265±10mm",
+      "B型取物袋直径": "10.5±1mm"
+    },
+    "sterilization": {
+      "method": "环氧乙烷",
+      "indicator": "灭菌指示标识"
+    },
+    "packaging": {
+      "type": "吸塑盒+透析纸",
+      "sterile": true,
+      "single_use": true
+    },
+    "shelf_life": "3年",
+    "certifications": {
+      "international": "None",
+      "domestic": "None"
+    }
+  },
+  "strategy_context": {
+    "cluster_id": "laparoscopic_access_and_closure",
+    "cluster_name": "腹腔镜通路与闭合优先集群",
+    "priority": "tier_1",
+    "role_in_cluster": "取出标本组织",
+    "source_strategy": "strat_2026_04_20_cluster_priority",
+    "signal_refs": [
+      "sig_2026_04_20_gkp_laparoscopic_demand"
+    ]
+  }
+}

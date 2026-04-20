@@ -1,0 +1,17 @@
+{
+  "id": "sig_YYYY_MM_DD_topic_name",
+  "type": "External Market Signal",
+  "source": "Google Keywords Planner",
+  "status": "adopted",
+  "captured_at": "YYYY-MM-DD",
+  "evidence_bundle": "strategy_wiki/signals/<source>/<bundle-name>",
+  "evidence_files": [],
+  "summary": "One-line description of the demand, risk, or opportunity.",
+  "implications": [
+    "Implication 1",
+    "Implication 2"
+  ],
+  "relevant_products": [
+    "product_001"
+  ]
+}

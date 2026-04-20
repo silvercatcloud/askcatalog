@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FABRIC Processed Index",
+  "type": "object",
+  "required": ["metadata", "products_index", "data_categories", "processing_status"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["project", "company", "created_date", "data_version", "description"]
+    },
+    "products_index": {
+      "type": "array"
+    },
+    "data_categories": {
+      "type": "object"
+    },
+    "processing_status": {
+      "type": "object",
+      "required": ["total_products", "engineering_level", "marketing_level", "completion_rate"]
+    },
+    "strategy_summary": {
+      "type": "array"
+    }
+  }
+}

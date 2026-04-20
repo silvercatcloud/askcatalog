@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "product_id": "product_004",
+    "product_name": "一次性使用腹腔镜用穿刺器",
+    "source_files": [
+      "4、穿刺器2025.2.md"
+    ],
+    "processing_date": "2026-04-20",
+    "data_level": "Engineering Level"
+  },
+  "product": {
+    "id": "product_004",
+    "name": "一次性使用腹腔镜用穿刺器",
+    "type": "Product",
+    "models": {
+      "CCA型": [
+        "CCA5-60/110/160",
+        "CCA8-60/110/160",
+        "CCA10-60/110/160",
+        "CCA15-60/110/160",
+        "CCA18-60/110/160"
+      ],
+      "CCB型": [
+        "CCB5-60/100/160",
+        "CCB8-60/100/160",
+        "CCB10-60/100/160",
+        "CCB12-60/100/160",
+        "CCB15-60/100/160",
+        "CCB18-60/100/160"
+      ],
+      "CCC型": [
+        "CCC5-70",
+        "CCC10-70",
+        "CCC12-70",
+        "CCC15-70"
+      ]
+    },
+    "key_engineering_dimensions": {
+      "穿刺套管内径": {
+        "min": 5.8,
+        "max": 17.9,
+        "unit": "mm"
+      },
+      "穿刺锥外径": {
+        "min": 5.7,
+        "max": 17.7,
+        "unit": "mm"
+      },
+      "穿刺套管长度": {
+        "values": [
+          60,
+          100,
+          110,
+          160
+        ],
+        "unit": "mm"
+      },
+      "总长": {
+        "min": 98,
+        "max": 109,
+        "unit": "mm",
+        "note": "仅CCC型"
+      }
+    },
+    "source_file": "4、穿刺器2025.2.md",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "standard": "浙械注准20232021557",
+    "material": "高强度医用高分子材料+医用不锈钢"
+  },
+  "related_entities": {
+    "materials": [],
+    "procedures": [
+      {
+        "id": "procedure_004",
+        "name": "腹腔镜检查和手术过程中，对人体腹壁组织穿刺，建立腹腔手术的工作通道",
+        "type": "Procedure",
+        "source_file": "4、穿刺器2025.2.md",
+        "applicable_products": [
+          "product_004"
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "department_006",
+        "name": "胃肠外科",
+        "type": "Department",
+        "source_files": [
+          "4、穿刺器2025.2.md",
+          "5、切口保护套2025.2.md",
+          "6、取物袋2025.1.md"
+        ],
+        "applicable_products": [
+          "product_004",
+          "product_005",
+          "product_006"
+        ]
+      }
+    ],
+    "companies": [],
+    "standards": [
+      {
+        "id": "standard_004",
+        "name": "浙械注准20232021557",
+        "type": "Standard",
+        "source_file": "4、穿刺器2025.2.md"
+      }
+    ]
+  },
+  "relationships": {
+    "manufactured_by": [],
+    "used_in": [
+      {
+        "from": "product_004",
+        "to": "procedure_004",
+        "type": "used_in"
+      }
+    ],
+    "applicable_in": [
+      {
+        "from": "product_004",
+        "to": "department_006",
+        "type": "applicable_in"
+      }
+    ],
+    "contains_material": [],
+    "complies_with": [
+      {
+        "from": "product_004",
+        "to": "standard_004",
+        "type": "complies_with"
+      }
+    ],
+    "workflow_links": [
+      {
+        "from": "product_004",
+        "to": "product_005",
+        "type": "workflow_link",
+        "relation": "next_step",
+        "direction": "outgoing",
+        "label": "建立通路后保护切口"
+      },
+      {
+        "from": "product_004",
+        "to": "product_001",
+        "type": "workflow_link",
+        "relation": "adjacent_support",
+        "direction": "incoming",
+        "label": "在腹腔镜链路中作为相关结扎器械补充"
+      }
+    ]
+  },
+  "engineering_data": {
+    "tolerances": {
+      "穿刺套管内径": "5.8-17.9mm +0.3-0",
+      "穿刺锥外径": "5.7-17.7mm ±0.15mm",
+      "穿刺套管长度": [
+        "60±2.0mm",
+        "100±2.0mm",
+        "110±2.0mm",
+        "160±2.0mm"
+      ]
+    },
+    "sterilization": {
+      "method": "环氧乙烷",
+      "indicator": "灭菌指示标识"
+    },
+    "packaging": {
+      "type": "吸塑盒+透析纸",
+      "sterile": true,
+      "single_use": true
+    },
+    "shelf_life": "3年",
+    "certifications": {
+      "international": "None",
+      "domestic": "None"
+    }
+  },
+  "strategy_context": {
+    "cluster_id": "laparoscopic_access_and_closure",
+    "cluster_name": "腹腔镜通路与闭合优先集群",
+    "priority": "tier_1",
+    "role_in_cluster": "建立手术通路",
+    "source_strategy": "strat_2026_04_20_cluster_priority",
+    "signal_refs": [
+      "sig_2026_04_20_gkp_laparoscopic_demand"
+    ]
+  }
+}

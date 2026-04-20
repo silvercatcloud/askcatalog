@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品详情 - AskCatalog HUB</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-viasurg.css">
+</head>
+<body>
+
+<nav class="sticky-header">
+  <div class="nav-brand">ViaSurg AskCatalog</div>
+  <div class="nav-container">
+    <div class="nav-dropdown">
+      <span>参数矩阵</span>
+      <div class="dropdown-menu">
+        <div class="dropdown-column">
+          <strong>尺寸规格</strong>
+          <span onclick="filterBySpec('size', 'S')">S(小号)</span>
+          <span onclick="filterBySpec('size', 'M')">M(中号)</span>
+          <span onclick="filterBySpec('size', 'L')">L(大号)</span>
+        </div>
+        <div class="dropdown-column">
+          <strong>核心材质</strong>
+          <span onclick="filterBySpec('material', 'stainless')">医用不锈钢</span>
+          <span onclick="filterBySpec('material', 'titanium')">钛合金</span>
+          <span onclick="filterBySpec('material', 'polyethylene')">聚乙烯</span>
+        </div>
+        <div class="dropdown-column">
+          <strong>合规认证</strong>
+          <span onclick="filterBySpec('cert', 'guo-xie')">国械注准</span>
+          <span onclick="filterBySpec('cert', 'fda')">FDA 510(k)</span>
+          <span onclick="filterBySpec('cert', 'ce')">CE 标记</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-dropdown">
+      <span>临床术式</span>
+      <div class="dropdown-menu">
+        <div class="dropdown-column">
+          <strong>腹腔镜通路与闭合</strong>
+          <span onclick="filterByProcedure('closure-clip')">一次性闭合夹</span>
+          <span onclick="filterByProcedure('fascia-closure')">筋膜闭合器</span>
+          <span onclick="filterByProcedure('trocar')">穿刺器</span>
+        </div>
+        <div class="dropdown-column">
+          <strong>微创手术</strong>
+          <span onclick="filterByProcedure('retrieval-bag')">取物袋</span>
+          <span onclick="filterByProcedure('wound-protector')">切口保护套</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-dropdown">
+      <span>合规库</span>
+      <div class="dropdown-menu">
+        <div class="dropdown-column">
+          <strong>认证标准</strong>
+          <span onclick="filterByCompliance('iso13485')">ISO 13485</span>
+          <span onclick="filterByCompliance('iso10993')">ISO 10993-1</span>
+          <span onclick="filterByCompliance('yyt0316')">YY/T 0316</span>
+        </div>
+        <div class="dropdown-column">
+          <strong>法规要求</strong>
+          <span onclick="filterByCompliance('registration')">医疗器械注册</span>
+          <span onclick="filterByCompliance('biocompatibility')">生物相容性测试</span>
+          <span onclick="filterByCompliance('clinical-trials')">临床试验</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="nav-spacer"></div>
+  <button class="theme-toggle" id="themeToggle"><span id="themeIcon">DARK</span></button>
+</nav>
+
+<section class="product-detail-hero">
+  <div class="container">
+    <a href="index.html" class="back-link">返回产品列表</a>
+    <div id="productDetailContent"></div>
+  </div>
+</section>
+<script>
+const productCatalog = [
+  {
+    "id": "product_001",
+    "name": "一次性闭合夹 (DISPOSABLE CLOSING CLIP)",
+    "model": "JZJ-S",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "1、闭合夹-2025.1.md",
+    "data_level": [
+      "Engineering"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "腹腔镜通路与闭合优先集群",
+    "role": "补充结扎/闭合场景",
+    "specs": [
+      {
+        "key": "size",
+        "value": "S(小号) / M(中号) / L(大号)"
+      },
+      {
+        "key": "color",
+        "value": "绿色(S) / 紫色(M) / 金色(L) / 黑色"
+      },
+      {
+        "key": "公差-截面宽度",
+        "value": "a(±0.5)mm"
+      },
+      {
+        "key": "公差-截面高度",
+        "value": "b(±0.5)mm"
+      },
+      {
+        "key": "公差-夹臂长度",
+        "value": "L(±1.0)mm"
+      },
+      {
+        "key": "公差-夹臂厚度",
+        "value": "t(±0.2)mm"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Engineering Level",
+        "source": "product_001"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "环氧乙烷",
+        "source": "1、闭合夹-2025.1.md"
+      }
+    ]
+  },
+  {
+    "id": "product_002",
+    "name": "一次性使用包皮切割吻合器",
+    "model": "BP(A/B)-13H/L",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "2、包皮宣传单2025.1.md",
+    "data_level": [
+      "Engineering"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "",
+    "role": "",
+    "specs": [
+      {
+        "key": "环形刀直径",
+        "value": "13-36mm"
+      },
+      {
+        "key": "缝合钉高度",
+        "value": "3.2/2.8mm"
+      },
+      {
+        "key": "钉数",
+        "value": "10-26个"
+      },
+      {
+        "key": "龟头罩外径",
+        "value": "17.5-42.0mm"
+      },
+      {
+        "key": "手柄类型",
+        "value": "A款塑料手柄 / B款不锈钢手柄"
+      },
+      {
+        "key": "公差-环形刀直径",
+        "value": "13-36mm ±2.0mm"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Engineering Level",
+        "source": "product_002"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "环氧乙烷",
+        "source": "2、包皮宣传单2025.1.md"
+      }
+    ]
+  },
+  {
+    "id": "product_003",
+    "name": "一次性使用微创筋膜闭合器",
+    "model": "JM-1.4S",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "3、筋膜宣传单2025.md",
+    "data_level": [
+      "Engineering"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "腹腔镜通路与闭合优先集群",
+    "role": "闭合深层筋膜",
+    "specs": [
+      {
+        "key": "闭合器外壳直径Φ1",
+        "value": "13mm"
+      },
+      {
+        "key": "穿引器针管有效长度L",
+        "value": "90mm / 100mm / 160mm"
+      },
+      {
+        "key": "穿引器针管直径(Φ2)",
+        "value": "1.4mm / 1.6mm / 1.8mm / 2.1mm"
+      },
+      {
+        "key": "公差-闭合器外壳直径",
+        "value": "13±0.5mm"
+      },
+      {
+        "key": "公差-穿引器针管直径",
+        "value": "1.4±0.05mm / 1.6±0.05mm / 1.8±0.1mm / 2.1±0.1mm"
+      },
+      {
+        "key": "公差-穿引器针管长度",
+        "value": "90±5mm / 100±5mm / 160±15mm"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Engineering Level",
+        "source": "product_003"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "环氧乙烷",
+        "source": "3、筋膜宣传单2025.md"
+      }
+    ]
+  },
+  {
+    "id": "product_004",
+    "name": "一次性使用腹腔镜用穿刺器",
+    "model": "CCA5-60/110/160",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "4、穿刺器2025.2.md",
+    "data_level": [
+      "Engineering"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "腹腔镜通路与闭合优先集群",
+    "role": "建立手术通路",
+    "specs": [
+      {
+        "key": "穿刺套管内径",
+        "value": "min: 5.8；max: 17.9；unit: mm"
+      },
+      {
+        "key": "穿刺锥外径",
+        "value": "min: 5.7；max: 17.7；unit: mm"
+      },
+      {
+        "key": "穿刺套管长度",
+        "value": "values: 60 / 100 / 110 / 160；unit: mm"
+      },
+      {
+        "key": "总长",
+        "value": "min: 98；max: 109；unit: mm；note: 仅CCC型"
+      },
+      {
+        "key": "公差-穿刺套管内径",
+        "value": "5.8-17.9mm +0.3-0"
+      },
+      {
+        "key": "公差-穿刺锥外径",
+        "value": "5.7-17.7mm ±0.15mm"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Engineering Level",
+        "source": "product_004"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "环氧乙烷",
+        "source": "4、穿刺器2025.2.md"
+      }
+    ]
+  },
+  {
+    "id": "product_005",
+    "name": "一次性无菌手术切口保护套",
+    "model": "QTA-40/40-40/100",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "5、切口保护套2025.2.md",
+    "data_level": [
+      "Marketing"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "腹腔镜通路与闭合优先集群",
+    "role": "保护切口并维持暴露",
+    "specs": [
+      {
+        "key": "外环直径",
+        "value": "min: 40；max: 320；unit: mm"
+      },
+      {
+        "key": "置入环直径",
+        "value": "min: 30；max: 330；unit: mm"
+      },
+      {
+        "key": "通道直径",
+        "value": "min: 15；max: 320；unit: mm"
+      },
+      {
+        "key": "长度L",
+        "value": "min: 5；max: 250；unit: mm"
+      },
+      {
+        "key": "外环高度",
+        "value": "value: 16；unit: mm；note: 仅QTA型"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Marketing Level",
+        "source": "product_005"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "未提供",
+        "source": "5、切口保护套2025.2.md"
+      }
+    ]
+  },
+  {
+    "id": "product_006",
+    "name": "一次性取物袋",
+    "model": "QWA1/A2/A3-100",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "source_file": "6、取物袋2025.1.md",
+    "data_level": [
+      "Engineering"
+    ],
+    "defaultPackage": 50,
+    "price": "Request Quote",
+    "strategy_cluster": "腹腔镜通路与闭合优先集群",
+    "role": "取出标本组织",
+    "specs": [
+      {
+        "key": "容量",
+        "value": "min: 100；max: 750；unit: ml"
+      },
+      {
+        "key": "长度",
+        "value": "value: 265；unit: mm"
+      },
+      {
+        "key": "直径",
+        "value": "value: 10.5；unit: mm"
+      },
+      {
+        "key": "公差-B型取物袋长度",
+        "value": "265±10mm"
+      },
+      {
+        "key": "公差-B型取物袋直径",
+        "value": "10.5±1mm"
+      }
+    ],
+    "fffRows": [
+      {
+        "param": "数据等级",
+        "competitor": "Unverified catalog",
+        "offer": "Engineering Level",
+        "source": "product_006"
+      },
+      {
+        "param": "灭菌方式",
+        "competitor": "To be confirmed",
+        "offer": "环氧乙烷",
+        "source": "6、取物袋2025.1.md"
+      }
+    ]
+  }
+];
+function initTheme() { applyTheme(localStorage.getItem('theme') || 'light'); }
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('theme', theme);
+  document.getElementById('themeIcon').textContent = theme === 'light' ? 'DARK' : 'LIGHT';
+}
+function toggleTheme() {
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(current === 'light' ? 'dark' : 'light');
+}
+function getUrlParameter(name) {
+  return new URLSearchParams(window.location.search).get(name) || '';
+}
+function renderProductDetail() {
+  const productId = getUrlParameter('id');
+  const product = productCatalog.find(p => p.id === productId) || productCatalog[0];
+  const specsHtml = product.specs.map(s => `<li><strong>${s.key}:</strong> ${s.value}</li>`).join('');
+  const fffHtml = `<table class="comparison-table"><thead><tr><th>参数</th><th>竞品</th><th>我们的 Offer</th></tr></thead><tbody>${product.fffRows.map(row => `<tr><td>${row.param}</td><td>${row.competitor}</td><td>${row.offer} <span class="pdf-chip">${row.source}</span></td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('productDetailContent').innerHTML = `
+    <div class="product-header">
+      <span class="product-badge">${product.data_level[0]} DATA</span>
+      <h1>${product.name}</h1>
+      <div class="product-meta">
+        <div class="meta-item">型号: <strong>${product.model}</strong></div>
+        <div class="meta-item">制造商: ${product.company}</div>
+        <div class="meta-item">包装: ${product.defaultPackage} 件/包</div>
+        <div class="meta-item">价格: ${product.price}</div>
+      </div>
+    </div>
+    <div class="product-content">
+      <div class="product-section"><h2>产品参数</h2><ul class="product-specs">${specsHtml}</ul></div>
+      <div class="product-section"><h2>FFF 等效性分析</h2><p class="section-intro">与竞品进行技术参数对比分析，展示我们的产品优势。</p>${fffHtml}</div>
+      <div class="product-actions"><button class="btn btn-primary" onclick="alert('RFQ 已进入询价流程')">发起询价</button><a class="btn btn-secondary" href="index.html">返回列表</a></div>
+    </div>`;
+}
+function filterBySpec() { window.location.href = 'index.html'; }
+function filterByProcedure() { window.location.href = 'index.html'; }
+function filterByCompliance() { window.location.href = 'index.html'; }
+document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
+  renderProductDetail();
+  document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+});
+</script>
+</body>
+</html>

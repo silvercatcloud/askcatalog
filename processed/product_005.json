@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "product_id": "product_005",
+    "product_name": "一次性无菌手术切口保护套",
+    "source_files": [
+      "5、切口保护套2025.2.md"
+    ],
+    "processing_date": "2026-04-20",
+    "data_level": "Marketing Level"
+  },
+  "product": {
+    "id": "product_005",
+    "name": "一次性无菌手术切口保护套",
+    "type": "Product",
+    "models": {
+      "QTA型": [
+        "QTA-40/40-40/100",
+        "QTA-50/50-50/100",
+        "QTA-60/70-60/150",
+        "QTA-70/80-70/150",
+        "QTA-80/90-80/150",
+        "QTA-100/110-100/150",
+        "QTA-120/130-120/250",
+        "QTA-150/160-150/250",
+        "QTA-180/190-180/250",
+        "QTA-200/210-200/250",
+        "QTA-220/230-220/250",
+        "QTA-250/260-250/250",
+        "QTA-270/280-270/250",
+        "QTA-280/290-280/250",
+        "QTA-320/330-320/250"
+      ],
+      "QTB型": [
+        "QTB-40/30-15/20",
+        "QTB-40/30-15/30",
+        "QTB-50/40-15/20",
+        "QTB-50/40-25/25",
+        "QTB-50/40-25/35",
+        "QTB-60/50-25/25",
+        "QTB-60/50-25/50",
+        "QTB-70/60-35/50",
+        "QTB-70/70-35/30",
+        "QTB-70/70-35/40",
+        "QTB-100/80-60/40",
+        "QTB-120/100-60/25",
+        "QTB-120/100-60/40",
+        "QTB-150/70-50/20",
+        "QTB-150/70-60/5"
+      ]
+    },
+    "key_engineering_dimensions": {
+      "外环直径": {
+        "min": 40,
+        "max": 320,
+        "unit": "mm"
+      },
+      "置入环直径": {
+        "min": 30,
+        "max": 330,
+        "unit": "mm"
+      },
+      "通道直径": {
+        "min": 15,
+        "max": 320,
+        "unit": "mm"
+      },
+      "长度L": {
+        "min": 5,
+        "max": 250,
+        "unit": "mm"
+      },
+      "外环高度": {
+        "value": 16,
+        "unit": "mm",
+        "note": "仅QTA型"
+      }
+    },
+    "source_file": "5、切口保护套2025.2.md",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "material": "两种材质（未具体说明）"
+  },
+  "related_entities": {
+    "materials": [],
+    "procedures": [
+      {
+        "id": "procedure_005",
+        "name": "腹腔镜手术、小切口手术",
+        "type": "Procedure",
+        "source_file": "5、切口保护套2025.2.md",
+        "applicable_products": [
+          "product_005"
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "department_005",
+        "name": "肝胰脾胆外科",
+        "type": "Department",
+        "source_files": [
+          "5、切口保护套2025.2.md",
+          "6、取物袋2025.1.md"
+        ],
+        "applicable_products": [
+          "product_005",
+          "product_006"
+        ]
+      },
+      {
+        "id": "department_006",
+        "name": "胃肠外科",
+        "type": "Department",
+        "source_files": [
+          "4、穿刺器2025.2.md",
+          "5、切口保护套2025.2.md",
+          "6、取物袋2025.1.md"
+        ],
+        "applicable_products": [
+          "product_004",
+          "product_005",
+          "product_006"
+        ]
+      }
+    ],
+    "companies": [],
+    "standards": []
+  },
+  "relationships": {
+    "manufactured_by": [],
+    "used_in": [
+      {
+        "from": "product_005",
+        "to": "procedure_005",
+        "type": "used_in"
+      }
+    ],
+    "applicable_in": [
+      {
+        "from": "product_005",
+        "to": "department_005",
+        "type": "applicable_in"
+      },
+      {
+        "from": "product_005",
+        "to": "department_006",
+        "type": "applicable_in"
+      }
+    ],
+    "contains_material": [],
+    "complies_with": [],
+    "workflow_links": [
+      {
+        "from": "product_005",
+        "to": "product_004",
+        "type": "workflow_link",
+        "relation": "next_step",
+        "direction": "incoming",
+        "label": "建立通路后保护切口"
+      },
+      {
+        "from": "product_005",
+        "to": "product_006",
+        "type": "workflow_link",
+        "relation": "next_step",
+        "direction": "outgoing",
+        "label": "切口保护后进入标本取出"
+      }
+    ]
+  },
+  "engineering_data": {
+    "tolerances": {},
+    "sterilization": {},
+    "packaging": {},
+    "shelf_life": "",
+    "certifications": {
+      "international": "None",
+      "domestic": "None"
+    }
+  },
+  "strategy_context": {
+    "cluster_id": "laparoscopic_access_and_closure",
+    "cluster_name": "腹腔镜通路与闭合优先集群",
+    "priority": "tier_1",
+    "role_in_cluster": "保护切口并维持暴露",
+    "source_strategy": "strat_2026_04_20_cluster_priority",
+    "signal_refs": [
+      "sig_2026_04_20_gkp_laparoscopic_demand"
+    ]
+  }
+}

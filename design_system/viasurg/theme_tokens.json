@@ -1,0 +1,147 @@
+{
+    "version": "3.0",
+    "name": "ViaSurg Design System",
+    "description": "Precision Brutalism & Surgical Certainty",
+    "themes": {
+        "light": {
+            "colors": {
+                "neutrals": {
+                    "white": "#ffffff",
+                    "surface_gray": "#f4f4f5",
+                    "border_core": "#e4e4e7",
+                    "slate_steel": "#475569",
+                    "surgical_onyx": "#090e17",
+                    "abyss_black": "#050505"
+                },
+                "brand": {
+                    "surgical_teal": "#007a8d",
+                    "teal_hover": "#006373",
+                    "teal_deep": "#004d59",
+                    "teal_muted": "rgba(0,122,141,0.1)"
+                },
+                "feedback": {
+                    "clinical_green": "#10b981",
+                    "alert_crimson": "#dc2626",
+                    "focus_ring": "#007a8d"
+                }
+            },
+            "typography": {
+                "fontFamilies": {
+                    "display": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+                    "mono": "'JetBrains Mono', 'Courier New', monospace"
+                },
+                "sizes": {
+                    "hero_display": "80px",
+                    "title_large": "56px",
+                    "title_medium": "40px",
+                    "heading": "24px",
+                    "body_large": "18px",
+                    "body_standard": "16px",
+                    "button_label": "16px",
+                    "data_highlight": "24px",
+                    "data_standard": "14px",
+                    "micro_badge": "11px",
+                    "nano_label": "10px"
+                },
+                "weights": {
+                    "regular": 400,
+                    "medium": 500,
+                    "semibold": 600,
+                    "bold": 700,
+                    "extrabold": 800
+                }
+            },
+            "spacing": {
+                "xs": "4px",
+                "sm": "8px",
+                "md": "16px",
+                "lg": "24px",
+                "xl": "32px",
+                "2xl": "48px",
+                "3xl": "64px",
+                "4xl": "96px",
+                "5xl": "128px",
+                "6xl": "192px"
+            },
+            "radius": {
+                "none": "0px",
+                "micro": "2px",
+                "full": "50%"
+            },
+            "shadows": {
+                "hard_drop": "6px 6px 0px 0px #090e17",
+                "deep_block": "12px 12px 0px 0px #090e17",
+                "dark_lift": "0px 25px 50px -12px rgba(0,0,0,0.5)"
+            }
+        },
+        "dark": {
+            "colors": {
+                "neutrals": {
+                    "white": "#050505",
+                    "surface_gray": "#1c1c1e",
+                    "border_core": "#2d2d30",
+                    "slate_steel": "#94a3b8",
+                    "surgical_onyx": "#ffffff",
+                    "abyss_black": "#ffffff"
+                },
+                "brand": {
+                    "surgical_teal": "#007a8d",
+                    "teal_hover": "#006373",
+                    "teal_deep": "#004d59",
+                    "teal_muted": "rgba(0,122,141,0.1)"
+                },
+                "feedback": {
+                    "clinical_green": "#10b981",
+                    "alert_crimson": "#dc2626",
+                    "focus_ring": "#007a8d"
+                }
+            }
+        }
+    },
+    "components": {
+        "button_primary": {
+            "background": "{brand.surgical_teal}",
+            "text_color": "#ffffff",
+            "padding": "16px 32px",
+            "radius": "0px",
+            "font_weight": 600,
+            "hover": {
+                "background": "{brand.teal_hover}",
+                "shadow": "{shadows.hard_drop}",
+                "transform": "translateY(-2px)"
+            }
+        },
+        "button_secondary": {
+            "background": "transparent",
+            "text_color": "{neutrals.surgical_onyx}",
+            "border": "2px solid {neutrals.surgical_onyx}",
+            "padding": "16px 32px",
+            "radius": "0px",
+            "hover": {
+                "background": "{neutrals.surface_gray}",
+                "shadow": "{shadows.hard_drop}"
+            }
+        },
+        "card": {
+            "background": "{neutrals.surface_gray}",
+            "border": "2px solid {neutrals.surgical_onyx}",
+            "padding": "32px",
+            "radius": "0px",
+            "hover": {
+                "shadow": "{shadows.hard_drop}",
+                "transform": "translate(-4px, -4px)"
+            }
+        },
+        "input": {
+            "background": "{neutrals.surface_gray}",
+            "border": "1px solid {neutrals.border_core}",
+            "text_color": "{neutrals.surgical_onyx}",
+            "radius": "0px",
+            "focus": {
+                "border": "2px solid {brand.surgical_teal}",
+                "background": "{neutrals.white}",
+                "shadow": "0 0 0 1px {brand.surgical_teal}"
+            }
+        }
+    }
+}

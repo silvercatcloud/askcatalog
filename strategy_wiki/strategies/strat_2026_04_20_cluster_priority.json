@@ -1,0 +1,19 @@
+{
+  "id": "strat_2026_04_20_cluster_priority",
+  "name": "Laparoscopic Access and Closure Cluster Priority",
+  "source_insight": "ins_2026_04_20_access_closure_cluster",
+  "actions": [
+    "Treat product_004, product_005, product_006, product_003, and product_001 as the first strategic product cluster for downstream graph enrichment and presentation.",
+    "Normalize and strengthen cross-links for the laparoscopic workflow across processed JSON files, Obsidian notes, and future delivery assets.",
+    "Use the copied Google Keywords Planner files as the external justification layer for why this cluster is prioritized first."
+  ],
+  "targets": [
+    "processed/product_001.json",
+    "processed/product_003.json",
+    "processed/product_004.json",
+    "processed/product_005.json",
+    "processed/product_006.json",
+    "obsidian_vault/00-索引控制台/手术全链路图谱.md"
+  ],
+  "status": "executing"
+}

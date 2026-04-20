@@ -1,0 +1,46 @@
+{
+  "id": "sig_2026_04_20_gkp_laparoscopic_demand",
+  "type": "External Market Signal",
+  "source": "Google Keywords Planner",
+  "status": "adopted",
+  "captured_at": "2026-04-20",
+  "evidence_bundle": "strategy_wiki/signals/Google Keywords Planner/基础品类",
+  "evidence_files": [
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_41_51.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_42_04.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_42_19.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_42_32.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_42_45.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_42_56.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_43_08.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_43_24.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_43_37.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_43_48.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_03.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_14.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_24.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_35.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_47.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_44_58.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_45_09.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_45_19.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_45_30.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_45_42.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/Keyword Stats 2026-03-31 at 02_45_55.csv",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/uconvit.sh",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/分析结果及策略.md",
+    "strategy_wiki/signals/Google Keywords Planner/基础品类/搜索方案.md"
+  ],
+  "summary": "Commercial keyword demand clusters around laparoscopic access, closure, and consumable categories relevant to the current FABRIC product graph.",
+  "implications": [
+    "The current FABRIC graph already overlaps with several commercially validated terms, especially trocar, clips, wound protection, retrieval, and closure workflow products.",
+    "The first strategic build-out should focus on the existing laparoscopic workflow cluster before expanding into adjacent categories not yet modeled in the workspace."
+  ],
+  "relevant_products": [
+    "product_001",
+    "product_003",
+    "product_004",
+    "product_005",
+    "product_006"
+  ]
+}

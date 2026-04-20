@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "product_id": "product_002",
+    "product_name": "一次性使用包皮切割吻合器",
+    "source_files": [
+      "2、包皮宣传单2025.1.md"
+    ],
+    "processing_date": "2026-04-20",
+    "data_level": "Engineering Level"
+  },
+  "product": {
+    "id": "product_002",
+    "name": "一次性使用包皮切割吻合器",
+    "type": "Product",
+    "models": [
+      "BP(A/B)-13H/L",
+      "BP(A/B)-15H/L",
+      "BP(A/B)-18H/L",
+      "BP(A/B)-21H/L",
+      "BP(A/B)-22H/L",
+      "BP(A/B)-24H/L",
+      "BP(A/B)-26H/L",
+      "BP(A/B)-29H/L",
+      "BP(A/B)-32H/L",
+      "BP(A/B)-34H/L",
+      "BP(A/B)-36H/L"
+    ],
+    "specifications": {
+      "环形刀直径": "13-36mm",
+      "缝合钉高度": "3.2/2.8mm",
+      "钉数": "10-26个",
+      "龟头罩外径": "17.5-42.0mm",
+      "手柄类型": [
+        "A款塑料手柄",
+        "B款不锈钢手柄"
+      ]
+    },
+    "source_file": "2、包皮宣传单2025.1.md",
+    "company": "力可束(浙江)医疗科技有限公司"
+  },
+  "related_entities": {
+    "materials": [],
+    "procedures": [
+      {
+        "id": "procedure_002",
+        "name": "包皮切割缝合手术",
+        "type": "Procedure",
+        "source_file": "2、包皮宣传单2025.1.md",
+        "applicable_products": [
+          "product_002"
+        ]
+      }
+    ],
+    "departments": [],
+    "companies": [
+      {
+        "id": "company_001",
+        "name": "力可束(浙江)医疗科技有限公司",
+        "type": "Company",
+        "address": "浙江省杭州市桐庐县县城健康路9号3号楼401",
+        "sales_phone": "0571-64626678",
+        "service_phone": "0571-64636678",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "2、包皮宣传单2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "products": [
+          "product_001",
+          "product_002",
+          "product_003"
+        ]
+      }
+    ],
+    "standards": []
+  },
+  "relationships": {
+    "manufactured_by": [
+      {
+        "from": "product_002",
+        "to": "company_001",
+        "type": "manufactured_by"
+      }
+    ],
+    "used_in": [
+      {
+        "from": "product_002",
+        "to": "procedure_002",
+        "type": "used_in"
+      }
+    ],
+    "applicable_in": [],
+    "contains_material": [],
+    "complies_with": []
+  },
+  "engineering_data": {
+    "tolerances": {
+      "环形刀直径": "13-36mm ±2.0mm",
+      "缝合钉高度": "3.2/2.8mm ±0.2mm",
+      "龟头罩外径": "17.5-42.0mm ±2.0mm",
+      "工作长度": "110mm ±5.0mm"
+    },
+    "sterilization": {
+      "method": "环氧乙烷",
+      "indicator": "灭菌指示标识"
+    },
+    "packaging": {
+      "type": "吸塑盒+透析纸",
+      "sterile": true,
+      "single_use": true
+    },
+    "shelf_life": "3年",
+    "certifications": {
+      "international": "None",
+      "domestic": "None"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "product_id": "product_001",
+    "product_name": "一次性闭合夹 (DISPOSABLE CLOSING CLIP)",
+    "source_files": [
+      "1、闭合夹-2025.1.md"
+    ],
+    "processing_date": "2026-04-20",
+    "data_level": "Engineering Level"
+  },
+  "product": {
+    "id": "product_001",
+    "name": "一次性闭合夹 (DISPOSABLE CLOSING CLIP)",
+    "type": "Product",
+    "models": [
+      "JZJ-S",
+      "JZJ-M",
+      "JZJ-L",
+      "C203.01",
+      "C203.02",
+      "C203.03",
+      "C204.01",
+      "C204.02"
+    ],
+    "specifications": {
+      "size": [
+        "S(小号)",
+        "M(中号)",
+        "L(大号)"
+      ],
+      "color": [
+        "绿色(S)",
+        "紫色(M)",
+        "金色(L)",
+        "黑色"
+      ]
+    },
+    "source_file": "1、闭合夹-2025.1.md",
+    "company": "力可束(浙江)医疗科技有限公司",
+    "standard": "国械注准20243020412"
+  },
+  "related_entities": {
+    "materials": [
+      {
+        "id": "material_001",
+        "name": "惰性进口材料",
+        "type": "Material",
+        "material_status": "Pending_Clarification",
+        "description": "生物相容性好，不在体内分解，牢靠可透射线，CT/MRI检查无散射、无伪影",
+        "source_file": "1、闭合夹-2025.1.md",
+        "used_in": [
+          "product_001"
+        ]
+      }
+    ],
+    "procedures": [
+      {
+        "id": "procedure_001",
+        "name": "胆囊切除术",
+        "type": "Procedure",
+        "source_file": "1、闭合夹-2025.1.md",
+        "applicable_products": [
+          "product_001"
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "department_001",
+        "name": "普外科",
+        "type": "Department",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "applicable_products": [
+          "product_001",
+          "product_003"
+        ]
+      },
+      {
+        "id": "department_002",
+        "name": "泌尿外科",
+        "type": "Department",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "applicable_products": [
+          "product_001",
+          "product_003"
+        ]
+      },
+      {
+        "id": "department_003",
+        "name": "妇科",
+        "type": "Department",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "applicable_products": [
+          "product_001",
+          "product_003"
+        ]
+      },
+      {
+        "id": "department_004",
+        "name": "胸外科",
+        "type": "Department",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "applicable_products": [
+          "product_001",
+          "product_003"
+        ]
+      }
+    ],
+    "companies": [
+      {
+        "id": "company_001",
+        "name": "力可束(浙江)医疗科技有限公司",
+        "type": "Company",
+        "address": "浙江省杭州市桐庐县县城健康路9号3号楼401",
+        "sales_phone": "0571-64626678",
+        "service_phone": "0571-64636678",
+        "source_files": [
+          "1、闭合夹-2025.1.md",
+          "2、包皮宣传单2025.1.md",
+          "3、筋膜宣传单2025.md"
+        ],
+        "products": [
+          "product_001",
+          "product_002",
+          "product_003"
+        ]
+      }
+    ],
+    "standards": [
+      {
+        "id": "standard_001",
+        "name": "国械注准20243020412",
+        "type": "Standard",
+        "source_file": "1、闭合夹-2025.1.md"
+      }
+    ]
+  },
+  "relationships": {
+    "manufactured_by": [
+      {
+        "from": "product_001",
+        "to": "company_001",
+        "type": "manufactured_by"
+      }
+    ],
+    "used_in": [
+      {
+        "from": "product_001",
+        "to": "procedure_001",
+        "type": "used_in"
+      }
+    ],
+    "applicable_in": [
+      {
+        "from": "product_001",
+        "to": "department_001",
+        "type": "applicable_in"
+      },
+      {
+        "from": "product_001",
+        "to": "department_002",
+        "type": "applicable_in"
+      },
+      {
+        "from": "product_001",
+        "to": "department_003",
+        "type": "applicable_in"
+      },
+      {
+        "from": "product_001",
+        "to": "department_004",
+        "type": "applicable_in"
+      }
+    ],
+    "contains_material": [
+      {
+        "from": "product_001",
+        "to": "material_001",
+        "type": "contains_material"
+      }
+    ],
+    "complies_with": [
+      {
+        "from": "product_001",
+        "to": "standard_001",
+        "type": "complies_with"
+      }
+    ],
+    "workflow_links": [
+      {
+        "from": "product_001",
+        "to": "product_004",
+        "type": "workflow_link",
+        "relation": "adjacent_support",
+        "direction": "outgoing",
+        "label": "在腹腔镜链路中作为相关结扎器械补充"
+      }
+    ]
+  },
+  "engineering_data": {
+    "tolerances": {
+      "截面宽度": "a(±0.5)mm",
+      "截面高度": "b(±0.5)mm",
+      "夹臂长度": "L(±1.0)mm",
+      "夹臂厚度": "t(±0.2)mm",
+      "夹臂角度": "α(±2°)度",
+      "夹臂开口宽度": "W(±0.5)mm"
+    },
+    "sterilization": {
+      "method": "环氧乙烷",
+      "indicator": "灭菌指示标识"
+    },
+    "packaging": {
+      "type": "吸塑盒+透析纸",
+      "sterile": true,
+      "single_use": true
+    },
+    "shelf_life": "3年",
+    "certifications": {
+      "international": "None",
+      "domestic": "国械注准20243020412"
+    }
+  },
+  "strategy_context": {
+    "cluster_id": "laparoscopic_access_and_closure",
+    "cluster_name": "腹腔镜通路与闭合优先集群",
+    "priority": "tier_1",
+    "role_in_cluster": "补充结扎/闭合场景",
+    "source_strategy": "strat_2026_04_20_cluster_priority",
+    "signal_refs": [
+      "sig_2026_04_20_gkp_laparoscopic_demand"
+    ]
+  }
+}

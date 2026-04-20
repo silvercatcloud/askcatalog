@@ -1,0 +1,165 @@
+{
+    "name": "AskCatalog HUB",
+    "version": "1.0",
+    "description": "Engineering-grade procurement platform powered by GTOS",
+    "design_system": "viasurg",
+    "features": {
+        "navigation": {
+            "sticky_header": true,
+            "dropdown_menu": true,
+            "parameter_matrix": {
+                "columns": [
+                    {
+                        "name": "尺寸规格",
+                        "values": [
+                            "3.0mm",
+                            "5.0mm",
+                            "5.8mm",
+                            "8.0mm",
+                            "10mm"
+                        ]
+                    },
+                    {
+                        "name": "核心材质",
+                        "values": [
+                            "医用不锈钢",
+                            "钛合金",
+                            "聚乙烯",
+                            "聚酯",
+                            "Nylon"
+                        ]
+                    },
+                    {
+                        "name": "合规认证",
+                        "values": [
+                            "FDA 510(k)",
+                            "CE 标记",
+                            "ISO 13485",
+                            "中国CFI",
+                            "已认证"
+                        ]
+                    }
+                ]
+            },
+            "theme_toggle": true
+        },
+        "hero": {
+            "title": "AskCatalog HUB",
+            "subtitle": "工程级采购平台 | 全球贸易数字操作系统（GTOS）",
+            "description": "🔍 支持产品等效性分析、快照锁定与RFQ流程"
+        },
+        "search": {
+            "enabled": true,
+            "placeholder": "输入产品名称或型号... 例如：穿刺器、JZJ-M",
+            "fields": [
+                "name",
+                "model",
+                "company",
+                "source_file"
+            ]
+        },
+        "product_grid": {
+            "layout": "responsive",
+            "min_width": "280px",
+            "default_data_level": "Engineering Level",
+            "show_specs": true,
+            "show_fff_analysis": true
+        },
+        "fff_analysis": {
+            "name": "Fast Format Flexibility",
+            "columns": [
+                "参数",
+                "竞品",
+                "我们的 Offer"
+            ],
+            "show_pdf_badges": true,
+            "show_tooltips": true
+        },
+        "rfq_sidebar": {
+            "sticky": true,
+            "width": "320px",
+            "fields": [
+                {
+                    "name": "domain",
+                    "label": "采购方域名",
+                    "type": "select"
+                },
+                {
+                    "name": "quantity",
+                    "label": "数量（件）",
+                    "type": "number",
+                    "auto_fill": true
+                },
+                {
+                    "name": "target_price",
+                    "label": "目标价格（USD/件）",
+                    "type": "number"
+                }
+            ],
+            "submit_button": {
+                "label": "🔒 SUBMIT & LOCK SNAPSHOT",
+                "action": "lock_snapshot"
+            }
+        },
+        "snapshot_locking": {
+            "enabled": true,
+            "method": "Object.freeze",
+            "console_output": true,
+            "ui_feedback": true,
+            "immutable_fields": [
+                "snapshotType",
+                "timestamp",
+                "requester",
+                "query",
+                "products"
+            ]
+        }
+    },
+    "product_data": {
+        "source": "processed_json",
+        "fallback": "hardcoded",
+        "mapping": {
+            "id": "product_id",
+            "name": "metadata.product_name",
+            "model": "product.models[0]",
+            "company": "product.company",
+            "source_file": "metadata.source_file",
+            "data_level": "metadata.data_level",
+            "price": "engineering_data.price_per_unit",
+            "specs": "product.specifications",
+            "fffRows": "engineering_data.competing_equivalence_analysis"
+        }
+    },
+    "default_products": [
+        {
+            "id": "product_puncture",
+            "name": "一次性穿刺器",
+            "model": "PT-58",
+            "company": "力可束(浙江)医疗科技有限公司",
+            "source_file": "product_004_puncture_device.json",
+            "data_level": "Engineering Level",
+            "defaultPackage": 15,
+            "price": "USD 12.80 / unit"
+        },
+        {
+            "id": "product_closure",
+            "name": "一次性使用微创筋膜闭合器",
+            "model": "JZJ-M",
+            "company": "维亚外科(北京)医疗器械有限公司",
+            "source_file": "product_003_fascia_closure.json",
+            "data_level": "Engineering Level",
+            "defaultPackage": 12,
+            "price": "USD 38.90 / unit"
+        },
+        {
+            "id": "product_retrieval",
+            "name": "一次性取物袋",
+            "model": "FB-200",
+            "company": "优能医疗(上海)器械制造有限公司",
+            "source_file": "product_006_retrieval_bag.json",
+            "data_level": "Engineering Level",
+            "defaultPackage": 20,
+            "price": "USD 9.50 / unit"
+        }
+    ]
+}

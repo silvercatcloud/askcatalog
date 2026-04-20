@@ -1,0 +1,16 @@
+{
+  "id": "strat_2026_04_20_signal_ingestion",
+  "name": "External Signal Ingestion Standardization",
+  "source_insight": "ins_2026_04_20_access_closure_cluster",
+  "actions": [
+    "Continue storing raw keyword, GSC, GA4, competitor, and partner evidence under strategy_wiki/signals/ as unmodified source material.",
+    "For each raw evidence bundle, create one normalized signal JSON file that summarizes the demand or risk in a machine-readable form.",
+    "Use future feedback data to mark strategies as proposed, executing, completed, or outdated in strategy_graph.json."
+  ],
+  "targets": [
+    "strategy_wiki/signals/",
+    "strategy_wiki/feedbacks/",
+    "strategy_wiki/strategy_graph.json"
+  ],
+  "status": "executing"
+}

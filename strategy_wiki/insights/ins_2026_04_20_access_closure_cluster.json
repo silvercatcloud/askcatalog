@@ -1,0 +1,6 @@
+{
+  "id": "ins_2026_04_20_access_closure_cluster",
+  "source_signal": "sig_2026_04_20_gkp_laparoscopic_demand",
+  "description": "The FABRIC workspace already contains a near-complete laparoscopic procedure cluster that aligns with external keyword demand: trocar for access, wound protector for protection, retrieval bag for specimen extraction, fascia closer for closure, and clips for ligation use cases.",
+  "conclusion": "The fastest path to a strategically useful system is to treat the current laparoscopic access-and-closure workflow as the primary commercialization cluster, then enrich and publish that cluster before modeling lower-priority categories."
+}

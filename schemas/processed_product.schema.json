@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FABRIC Processed Product",
+  "type": "object",
+  "required": [
+    "metadata",
+    "product",
+    "related_entities",
+    "relationships",
+    "engineering_data"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["product_id", "product_name", "source_files", "processing_date", "data_level"]
+    },
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "type"]
+    },
+    "related_entities": {
+      "type": "object",
+      "required": ["materials", "procedures", "departments", "companies", "standards"]
+    },
+    "relationships": {
+      "type": "object",
+      "required": ["manufactured_by", "used_in", "applicable_in", "contains_material", "complies_with"]
+    },
+    "engineering_data": {
+      "type": "object",
+      "required": ["tolerances", "sterilization", "packaging", "shelf_life", "certifications"]
+    },
+    "strategy_context": {
+      "type": "object"
+    }
+  }
+}
